@@ -1,0 +1,22 @@
+package com.example.pf_cliente.ui.screens
+
+enum class NavScreens {
+    LOGIN,
+    CREATE_CLIENTE,
+    START,
+    DETAIL_CLIENTE,
+    ADD_ADDRESS,
+    MIS_DIRECCIONES,
+    DETALLE_DIRECCION,
+    MIS_MASCOTAS,
+    CREAR_MASCOTA,
+    EDITAR_MASCOTA,
+    PASEOS,
+    PASEO_ACTUAL,
+    PASEADOR_CERCANO,
+    DETALLE_PASEADOR,
+    HISTORIAL_PASEO,
+    RECORRIDO_PASEO,
+    RECORRIDO_FOTO,
+    SPLASH
+}
